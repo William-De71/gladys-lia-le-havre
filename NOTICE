@@ -1,0 +1,17 @@
+Gladys LiA Le Havre integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of LiA, the public transport of Le Havre
+Seine Métropole, published on https://opendata.transports-lia.fr and listed on
+https://transport.data.gouv.fr/datasets/reseau-de-transport-en-commun-lia-gtfs-siri
+under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/. Source: LiA, Le Havre Seine
+Métropole. The widgets show the source (LiA) and the time of each reading.
+The files under test/fixtures are extracts of these data (a derived
+database), kept under the ODbL 1.0.
+
+This community integration is not affiliated with, endorsed or sponsored by
+LiA, its operator or Le Havre Seine Métropole.
